@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/Domnguz">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2800&pause=1200&color=D9915F&center=true&vCenter=true&width=720&lines=Fundador+de+DomiTech+%E2%80%A2+Tumbes%2C+Per%C3%BA;Flasheo+y+Mantenimiento+PS2+%E2%80%A2+PS3+%E2%80%A2+PS4+%E2%80%A2+PC;Desarrollador+Web+Full+Stack+%7C+Laravel+%2B+React;Hardware+%2B+Software+de+alto+rendimiento" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2800&pause=1200&color=D9915F&center=true&vCenter=true&width=720&lines=Fundador+de+DomiTech+%E2%80%A2+Tumbes%2C+Per%C3%BA;Flasheo+y+Mantenimiento+PS2+%E2%80%A2+PS3+%E2%80%A2+PS4+%E2%80%A2+PC;Desarrollador+Web+Full+Stack+%7C+Laravel+%2B+React;Gamer+de+coraz%C3%B3n+%E2%80%A2+Red+Dead+Redemption+Fan" alt="Typing SVG" />
   </a>
 </div>
 
@@ -30,6 +30,11 @@ const david = {
     "Desarrollo web moderno con Laravel, PHP, React y Tailwind CSS",
     "Emprendimiento tecnológico y soluciones digitales a medida"
   ],
+  gamerMode: {
+    favorito: "Red Dead Redemption 2 🤠",
+    plataformas: ["PlayStation", "PC"],
+    lema: "Be loyal to what matters."
+  },
   actualmente: "Potenciando DomiTech y desarrollando aplicaciones web rápidas y claras."
 };
 ```
@@ -45,6 +50,22 @@ const david = {
   <img src="https://img.shields.io/badge/Mantenimiento-Arctic%20MX--4%20%26%20MX--6-0D0F12?style=for-the-badge&logo=amd&logoColor=E2A77C" alt="Mantenimiento Térmico" />
   <img src="https://img.shields.io/badge/PC%20%26%20Laptops-SSD%20%7C%20RAM%20%7C%20Limpieza-0D0F12?style=for-the-badge&logo=windows&logoColor=D9915F" alt="PC y Laptops" />
   <img src="https://img.shields.io/badge/Software-Windows%20%26%20Office-0D0F12?style=for-the-badge&logo=microsoftoffice&logoColor=E2A77C" alt="Software y Office" />
+</div>
+
+---
+
+### 🤠 Lado Gamer
+
+<div align="center">
+  <img width="100%" src="./assets/gamer-card.svg" alt="Gamer Profile - Red Dead Redemption II" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Juego%20Favorito-Red%20Dead%20Redemption%202-9E1B1B?style=for-the-badge&logo=rockstargames&logoColor=white&labelColor=0D0F12" alt="Red Dead Redemption 2" />
+  <img src="https://img.shields.io/badge/Consolas-PlayStation%20(PS2%20%E2%80%A2%20PS3%20%E2%80%A2%20PS4)-003791?style=for-the-badge&logo=playstation&logoColor=white&labelColor=0D0F12" alt="PlayStation" />
+  <img src="https://img.shields.io/badge/Plataforma-PC%20Gaming-1B2838?style=for-the-badge&logo=steam&logoColor=66C0F4&labelColor=0D0F12" alt="PC Gaming" />
 </div>
 
 ---
