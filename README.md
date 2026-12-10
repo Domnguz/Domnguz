@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,55:1c130d,100:c17a4b&height=210&section=header&text=DAVID%20%7C%20DOMITECH&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Servicio%20T%C3%A9cnico%20de%20Consolas%20%26%20PC%20%E2%80%A2%20Desarrollo%20Web&descSize=16&descAlignY=60&descColor=e2a77c&animation=fadeIn" alt="David | DomiTech Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,55:1c130d,100:c17a4b&height=210&section=header&text=DAVID%20%7C%20DOMITECH&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Servicio%20T%C3%A9cnico%20de%20Consolas%20y%20PC%20%E2%80%A2%20Desarrollo%20Web&descSize=16&descAlignY=60&animation=fadeIn" alt="David | DomiTech Header" />
 </div>
 
 <div align="center">
   <a href="https://github.com/Domnguz">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3200&pause=1000&color=D9915F&center=true&vCenter=true&width=720&lines=Fundador+de+DomiTech+%F0%9F%94%A7+Tumbes%2C+Per%C3%BA;Flasheo+%26+Mantenimiento+PS2+%E2%80%A2+PS3+%E2%80%A2+PS4+%E2%80%A2+PC;Desarrollador+Web+Full+Stack+%7C+Laravel+%2B+React;Construyendo+soluciones+reales+en+hardware+y+software" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2800&pause=1200&color=D9915F&center=true&vCenter=true&width=720&lines=Fundador+de+DomiTech+%E2%80%A2+Tumbes%2C+Per%C3%BA;Flasheo+y+Mantenimiento+PS2+%E2%80%A2+PS3+%E2%80%A2+PS4+%E2%80%A2+PC;Desarrollador+Web+Full+Stack+%7C+Laravel+%2B+React;Hardware+%2B+Software+de+alto+rendimiento" alt="Typing SVG" />
   </a>
 </div>
 
